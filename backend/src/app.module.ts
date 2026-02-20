@@ -16,7 +16,7 @@ import { HrModule } from './modules/hr/hr.module';
 import { PayrollModule } from './modules/payroll/payroll.module';
 import { ReportsModule } from './modules/reports/reports.module';
 import { NotificationsModule } from './modules/notifications/notifications.module';
-import { AuditModule } from './modules/audit/audit.module';
+import { AuditModule } from './modules/audit/audit.module';\nimport { TaxModule } from './modules/tax/tax.module';
 import { TenantGuard } from './common/guards/tenant.guard';
 
 @Module({
@@ -37,7 +37,7 @@ import { TenantGuard } from './common/guards/tenant.guard';
     PayrollModule,
     ReportsModule,
     NotificationsModule,
-    AuditModule,
+    AuditModule,\n    TaxModule,
   ],
   providers: [
     {
