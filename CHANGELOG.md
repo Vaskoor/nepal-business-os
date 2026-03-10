@@ -1,18 +1,13 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- Tax module: VAT 13% math, invoice totals, FY 2083/84 salary slabs, SSF
+- Tax REST endpoints and unit tests
+- README rewritten as a plain professional reference
 
-### Changed
-- README documentation updates
-- Dependency version updates
+## 2026-06-15
 
-### Fixed
-- Minor bug fixes and improvements
+### Added
+- Initial release: multi-tenant accounting, billing, inventory, HR, reports
