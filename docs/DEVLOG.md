@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-03-24
+
+- fix: slab bands apply marginally
+
 ## 2026-03-17
 
 - fix: invoice totals round to paisa
