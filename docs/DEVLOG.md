@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-02
+
+- feat: exempt line support in invoice totals
+
 ## 2026-03-24
 
 - fix: slab bands apply marginally
