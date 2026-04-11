@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-11
+
+- docs: README test instructions
+
 ## 2026-04-02
 
 - feat: exempt line support in invoice totals
