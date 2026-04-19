@@ -1,5 +1,9 @@
 # Development Log
 
+## 2026-04-19
+
+- fix: ssf contributions round consistently
+
 ## 2026-04-11
 
 - docs: README test instructions
